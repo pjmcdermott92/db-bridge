@@ -1,0 +1,496 @@
+{"level":"INFO","message":"[12:17:34.164 PM]: Creating new connection object"}
+{"level":"INFO","message":"[12:17:34.174 PM]: Creating Connection[id: e91b661d-7f31-4eb5-98c2-bd760de51399] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_SUNNYSIDEUSDUSAZ_CUSTOMER_WEB20768_DSR_READ_ONLY_AR, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os:"}
+{"level":"INFO","message":"[12:17:34.175 PM]: Connection[id: e91b661d-7f31-4eb5-98c2-bd760de51399] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[12:17:34.175 PM]: Connection[id: e91b661d-7f31-4eb5-98c2-bd760de51399] - connection object created successfully."}
+{"level":"INFO","message":"[12:17:34.176 PM]: Connection[id: e91b661d-7f31-4eb5-98c2-bd760de51399] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[12:17:34.176 PM]: Connection[id: e91b661d-7f31-4eb5-98c2-bd760de51399] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[12:17:34.177 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[12:17:34.178 PM]: No client config detected."}
+{"level":"INFO","message":"[12:17:34.178 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[12:17:34.179 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[12:17:34.181 PM]: Connection[id: e91b661d-7f31-4eb5-98c2-bd760de51399] - connected successfully after 5.47 milliseconds"}
+{"level":"INFO","message":"[12:18:13.603 PM]: Creating new connection object"}
+{"level":"INFO","message":"[12:18:13.619 PM]: Creating Connection[id: c666f1d3-740e-4c23-94bf-7f7651163f9f] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_SUNNYSIDEUSDUSAZ_CUSTOMER_WEB20768_DSR_READ_ONLY_AR, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os:"}
+{"level":"INFO","message":"[12:18:13.624 PM]: Connection[id: c666f1d3-740e-4c23-94bf-7f7651163f9f] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[12:18:13.625 PM]: Connection[id: c666f1d3-740e-4c23-94bf-7f7651163f9f] - connection object created successfully."}
+{"level":"INFO","message":"[12:18:13.626 PM]: Connection[id: c666f1d3-740e-4c23-94bf-7f7651163f9f] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[12:18:13.628 PM]: Connection[id: c666f1d3-740e-4c23-94bf-7f7651163f9f] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[12:18:13.632 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[12:18:13.634 PM]: No client config detected."}
+{"level":"INFO","message":"[12:18:13.639 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[12:18:13.640 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[12:18:13.643 PM]: Connection[id: c666f1d3-740e-4c23-94bf-7f7651163f9f] - connected successfully after 16.94 milliseconds"}
+{"level":"INFO","message":"[12:19:20.445 PM]: Creating new connection object"}
+{"level":"INFO","message":"[12:19:20.455 PM]: Creating Connection[id: c6417c17-4dd9-4d4b-adce-89f8e933f25c] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_SUNNYSIDEUSDUSAZ_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os"}
+{"level":"INFO","message":"[12:19:20.455 PM]: Connection[id: c6417c17-4dd9-4d4b-adce-89f8e933f25c] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[12:19:20.456 PM]: Connection[id: c6417c17-4dd9-4d4b-adce-89f8e933f25c] - connection object created successfully."}
+{"level":"INFO","message":"[12:19:20.456 PM]: Connection[id: c6417c17-4dd9-4d4b-adce-89f8e933f25c] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[12:19:20.457 PM]: Connection[id: c6417c17-4dd9-4d4b-adce-89f8e933f25c] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[12:19:20.457 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[12:19:20.460 PM]: No client config detected."}
+{"level":"INFO","message":"[12:19:20.460 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[12:19:20.461 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[12:19:20.463 PM]: Connection[id: c6417c17-4dd9-4d4b-adce-89f8e933f25c] - connected successfully after 7.16 milliseconds"}
+{"level":"INFO","message":"[12:20:18.143 PM]: Creating new connection object"}
+{"level":"INFO","message":"[12:20:18.154 PM]: Creating Connection[id: d49b3273-d59e-410c-b7df-29cb7bc48556] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: undefined, schema: undefined, warehouse: undefined, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22631"}
+{"level":"INFO","message":"[12:20:18.154 PM]: Connection[id: d49b3273-d59e-410c-b7df-29cb7bc48556] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[12:20:18.155 PM]: Connection[id: d49b3273-d59e-410c-b7df-29cb7bc48556] - connection object created successfully."}
+{"level":"INFO","message":"[12:20:18.155 PM]: Connection[id: d49b3273-d59e-410c-b7df-29cb7bc48556] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[12:20:18.156 PM]: Connection[id: d49b3273-d59e-410c-b7df-29cb7bc48556] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[12:20:18.157 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[12:20:18.159 PM]: No client config detected."}
+{"level":"INFO","message":"[12:20:18.160 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[12:20:18.160 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[12:20:18.162 PM]: Connection[id: d49b3273-d59e-410c-b7df-29cb7bc48556] - connected successfully after 6.84 milliseconds"}
+{"level":"INFO","message":"[12:20:40.811 PM]: Creating new connection object"}
+{"level":"INFO","message":"[12:20:40.821 PM]: Creating Connection[id: eb9aab53-8def-4347-b443-f86b627afdd9] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: undefined, schema: undefined, warehouse: undefined, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22631"}
+{"level":"INFO","message":"[12:20:40.821 PM]: Connection[id: eb9aab53-8def-4347-b443-f86b627afdd9] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[12:20:40.822 PM]: Connection[id: eb9aab53-8def-4347-b443-f86b627afdd9] - connection object created successfully."}
+{"level":"INFO","message":"[12:20:40.822 PM]: Connection[id: eb9aab53-8def-4347-b443-f86b627afdd9] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[12:20:40.823 PM]: Connection[id: eb9aab53-8def-4347-b443-f86b627afdd9] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[12:20:40.823 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[12:20:40.824 PM]: No client config detected."}
+{"level":"INFO","message":"[12:20:40.825 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[12:20:40.825 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[12:20:40.827 PM]: Connection[id: eb9aab53-8def-4347-b443-f86b627afdd9] - connected successfully after 5.05 milliseconds"}
+{"level":"INFO","message":"[12:20:52.087 PM]: Creating new connection object"}
+{"level":"INFO","message":"[12:20:52.097 PM]: Creating Connection[id: b6836797-7887-48fe-adb5-c10afd7203d9] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_SUNNYSIDEUSDUSAZ_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os"}
+{"level":"INFO","message":"[12:20:52.098 PM]: Connection[id: b6836797-7887-48fe-adb5-c10afd7203d9] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[12:20:52.098 PM]: Connection[id: b6836797-7887-48fe-adb5-c10afd7203d9] - connection object created successfully."}
+{"level":"INFO","message":"[12:20:52.099 PM]: Connection[id: b6836797-7887-48fe-adb5-c10afd7203d9] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[12:20:52.099 PM]: Connection[id: b6836797-7887-48fe-adb5-c10afd7203d9] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[12:20:52.100 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[12:20:52.101 PM]: No client config detected."}
+{"level":"INFO","message":"[12:20:52.101 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[12:20:52.102 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[12:20:52.104 PM]: Connection[id: b6836797-7887-48fe-adb5-c10afd7203d9] - connected successfully after 5.14 milliseconds"}
+{"level":"INFO","message":"[12:21:12.888 PM]: Creating new connection object"}
+{"level":"INFO","message":"[12:21:12.899 PM]: Creating Connection[id: a04aff7d-2aac-4a17-9c99-0e1120f7dc3c] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_SUNNYSIDEUSDUSAZ_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os"}
+{"level":"INFO","message":"[12:21:12.900 PM]: Connection[id: a04aff7d-2aac-4a17-9c99-0e1120f7dc3c] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[12:21:12.900 PM]: Connection[id: a04aff7d-2aac-4a17-9c99-0e1120f7dc3c] - connection object created successfully."}
+{"level":"INFO","message":"[12:21:12.900 PM]: Connection[id: a04aff7d-2aac-4a17-9c99-0e1120f7dc3c] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[12:21:12.901 PM]: Connection[id: a04aff7d-2aac-4a17-9c99-0e1120f7dc3c] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[12:21:12.902 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[12:21:12.903 PM]: No client config detected."}
+{"level":"INFO","message":"[12:21:12.904 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[12:21:12.904 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[12:21:12.906 PM]: Connection[id: a04aff7d-2aac-4a17-9c99-0e1120f7dc3c] - connected successfully after 5.74 milliseconds"}
+{"level":"INFO","message":"[12:31:39.042 PM]: Creating new connection object"}
+{"level":"INFO","message":"[12:31:39.057 PM]: Creating Connection[id: e4e008d6-e0e1-4753-ae81-8d30b785dc8a] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_SUNNYSIDEUSDUSAZ_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os"}
+{"level":"INFO","message":"[12:31:39.057 PM]: Connection[id: e4e008d6-e0e1-4753-ae81-8d30b785dc8a] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[12:31:39.058 PM]: Connection[id: e4e008d6-e0e1-4753-ae81-8d30b785dc8a] - connection object created successfully."}
+{"level":"INFO","message":"[12:31:39.058 PM]: Connection[id: e4e008d6-e0e1-4753-ae81-8d30b785dc8a] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[12:31:39.059 PM]: Connection[id: e4e008d6-e0e1-4753-ae81-8d30b785dc8a] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[12:31:39.060 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[12:31:39.061 PM]: No client config detected."}
+{"level":"INFO","message":"[12:31:39.062 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[12:31:39.062 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[12:31:39.064 PM]: Connection[id: e4e008d6-e0e1-4753-ae81-8d30b785dc8a] - connected successfully after 5.95 milliseconds"}
+{"level":"INFO","message":"[12:32:07.050 PM]: Creating new connection object"}
+{"level":"INFO","message":"[12:32:07.061 PM]: Creating Connection[id: 40b0238a-286a-4b67-97ca-a7c8b7c55315] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_SUNNYSIDEUSDUSAZ_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os"}
+{"level":"INFO","message":"[12:32:07.062 PM]: Connection[id: 40b0238a-286a-4b67-97ca-a7c8b7c55315] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[12:32:07.062 PM]: Connection[id: 40b0238a-286a-4b67-97ca-a7c8b7c55315] - connection object created successfully."}
+{"level":"INFO","message":"[12:32:07.062 PM]: Connection[id: 40b0238a-286a-4b67-97ca-a7c8b7c55315] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[12:32:07.063 PM]: Connection[id: 40b0238a-286a-4b67-97ca-a7c8b7c55315] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[12:32:07.064 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[12:32:07.065 PM]: No client config detected."}
+{"level":"INFO","message":"[12:32:07.066 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[12:32:07.066 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[12:32:07.068 PM]: Connection[id: 40b0238a-286a-4b67-97ca-a7c8b7c55315] - connected successfully after 5.83 milliseconds"}
+{"level":"INFO","message":"[12:34:03.080 PM]: Creating new connection object"}
+{"level":"INFO","message":"[12:34:03.091 PM]: Creating Connection[id: 1f2cb483-18ea-4b17-84f3-f9650b1c99f2] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_SUNNYSIDEUSDUSAZ_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os"}
+{"level":"INFO","message":"[12:34:03.091 PM]: Connection[id: 1f2cb483-18ea-4b17-84f3-f9650b1c99f2] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[12:34:03.092 PM]: Connection[id: 1f2cb483-18ea-4b17-84f3-f9650b1c99f2] - connection object created successfully."}
+{"level":"INFO","message":"[12:34:03.105 PM]: Connection[id: 1f2cb483-18ea-4b17-84f3-f9650b1c99f2] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[12:34:03.106 PM]: Connection[id: 1f2cb483-18ea-4b17-84f3-f9650b1c99f2] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[12:34:03.107 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[12:34:03.109 PM]: No client config detected."}
+{"level":"INFO","message":"[12:34:03.115 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[12:34:03.116 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[12:34:03.125 PM]: Connection[id: 1f2cb483-18ea-4b17-84f3-f9650b1c99f2] - connected successfully after 19.55 milliseconds"}
+{"level":"INFO","message":"[12:35:40.084 PM]: Creating new connection object"}
+{"level":"INFO","message":"[12:35:40.095 PM]: Creating Connection[id: 2a0170ef-2cba-4426-80a7-32de0f225fe6] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_SUNNYSIDEUSDUSAZ_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os"}
+{"level":"INFO","message":"[12:35:40.096 PM]: Connection[id: 2a0170ef-2cba-4426-80a7-32de0f225fe6] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[12:35:40.096 PM]: Connection[id: 2a0170ef-2cba-4426-80a7-32de0f225fe6] - connection object created successfully."}
+{"level":"INFO","message":"[12:35:40.096 PM]: Connection[id: 2a0170ef-2cba-4426-80a7-32de0f225fe6] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[12:35:40.097 PM]: Connection[id: 2a0170ef-2cba-4426-80a7-32de0f225fe6] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[12:35:40.098 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[12:35:40.100 PM]: No client config detected."}
+{"level":"INFO","message":"[12:35:40.100 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[12:35:40.100 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[12:35:40.103 PM]: Connection[id: 2a0170ef-2cba-4426-80a7-32de0f225fe6] - connected successfully after 6.33 milliseconds"}
+{"level":"INFO","message":"[12:36:29.139 PM]: Creating new connection object"}
+{"level":"INFO","message":"[12:36:29.149 PM]: Creating Connection[id: a00d1a67-b95c-4f1b-965e-32b1a2a9a1a8] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[12:36:29.150 PM]: Connection[id: a00d1a67-b95c-4f1b-965e-32b1a2a9a1a8] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[12:36:29.150 PM]: Connection[id: a00d1a67-b95c-4f1b-965e-32b1a2a9a1a8] - connection object created successfully."}
+{"level":"INFO","message":"[12:36:29.150 PM]: Connection[id: a00d1a67-b95c-4f1b-965e-32b1a2a9a1a8] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[12:36:29.151 PM]: Connection[id: a00d1a67-b95c-4f1b-965e-32b1a2a9a1a8] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[12:36:29.151 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[12:36:29.153 PM]: No client config detected."}
+{"level":"INFO","message":"[12:36:29.153 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[12:36:29.153 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[12:36:29.155 PM]: Connection[id: a00d1a67-b95c-4f1b-965e-32b1a2a9a1a8] - connected successfully after 5.1 milliseconds"}
+{"level":"INFO","message":"[12:36:46.983 PM]: Creating new connection object"}
+{"level":"INFO","message":"[12:36:46.993 PM]: Creating Connection[id: 88036da0-3c39-421d-b05e-18852cf40ad2] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[12:36:46.993 PM]: Connection[id: 88036da0-3c39-421d-b05e-18852cf40ad2] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[12:36:46.994 PM]: Connection[id: 88036da0-3c39-421d-b05e-18852cf40ad2] - connection object created successfully."}
+{"level":"INFO","message":"[12:36:46.994 PM]: Connection[id: 88036da0-3c39-421d-b05e-18852cf40ad2] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[12:36:46.995 PM]: Connection[id: 88036da0-3c39-421d-b05e-18852cf40ad2] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[12:36:46.995 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[12:36:46.997 PM]: No client config detected."}
+{"level":"INFO","message":"[12:36:46.997 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[12:36:46.997 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[12:36:47.000 PM]: Connection[id: 88036da0-3c39-421d-b05e-18852cf40ad2] - connected successfully after 5.38 milliseconds"}
+{"level":"INFO","message":"[12:37:02.332 PM]: Creating new connection object"}
+{"level":"INFO","message":"[12:37:02.342 PM]: Creating Connection[id: 860ce126-b729-4a8c-9f0a-78ade0869b1d] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[12:37:02.343 PM]: Connection[id: 860ce126-b729-4a8c-9f0a-78ade0869b1d] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[12:37:02.343 PM]: Connection[id: 860ce126-b729-4a8c-9f0a-78ade0869b1d] - connection object created successfully."}
+{"level":"INFO","message":"[12:37:02.343 PM]: Connection[id: 860ce126-b729-4a8c-9f0a-78ade0869b1d] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[12:37:02.345 PM]: Connection[id: 860ce126-b729-4a8c-9f0a-78ade0869b1d] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[12:37:02.345 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[12:37:02.348 PM]: No client config detected."}
+{"level":"INFO","message":"[12:37:02.349 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[12:37:02.350 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[12:37:02.353 PM]: Connection[id: 860ce126-b729-4a8c-9f0a-78ade0869b1d] - connected successfully after 9.4 milliseconds"}
+{"level":"INFO","message":"[12:37:50.720 PM]: Creating new connection object"}
+{"level":"INFO","message":"[12:37:50.733 PM]: Creating Connection[id: 2b7ce6c7-c7c8-48e2-82df-5ca5445e766a] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[12:37:50.733 PM]: Connection[id: 2b7ce6c7-c7c8-48e2-82df-5ca5445e766a] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[12:37:50.734 PM]: Connection[id: 2b7ce6c7-c7c8-48e2-82df-5ca5445e766a] - connection object created successfully."}
+{"level":"INFO","message":"[12:37:50.734 PM]: Connection[id: 2b7ce6c7-c7c8-48e2-82df-5ca5445e766a] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[12:37:50.735 PM]: Connection[id: 2b7ce6c7-c7c8-48e2-82df-5ca5445e766a] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[12:37:50.736 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[12:37:50.738 PM]: No client config detected."}
+{"level":"INFO","message":"[12:37:50.738 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[12:37:50.738 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[12:37:50.741 PM]: Connection[id: 2b7ce6c7-c7c8-48e2-82df-5ca5445e766a] - connected successfully after 6.24 milliseconds"}
+{"level":"INFO","message":"[12:39:21.000 PM]: Creating new connection object"}
+{"level":"INFO","message":"[12:39:21.011 PM]: Creating Connection[id: 53b2bf38-2b29-4491-b88c-3d3b28b08ae3] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[12:39:21.011 PM]: Connection[id: 53b2bf38-2b29-4491-b88c-3d3b28b08ae3] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[12:39:21.012 PM]: Connection[id: 53b2bf38-2b29-4491-b88c-3d3b28b08ae3] - connection object created successfully."}
+{"level":"INFO","message":"[12:39:21.012 PM]: Connection[id: 53b2bf38-2b29-4491-b88c-3d3b28b08ae3] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[12:39:21.013 PM]: Connection[id: 53b2bf38-2b29-4491-b88c-3d3b28b08ae3] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[12:39:21.014 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[12:39:21.015 PM]: No client config detected."}
+{"level":"INFO","message":"[12:39:21.016 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[12:39:21.016 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[12:39:21.018 PM]: Connection[id: 53b2bf38-2b29-4491-b88c-3d3b28b08ae3] - connected successfully after 6.12 milliseconds"}
+{"level":"INFO","message":"[12:41:04.626 PM]: Creating new connection object"}
+{"level":"INFO","message":"[12:41:04.637 PM]: Creating Connection[id: 7017fbb1-efd6-4519-a8c7-3ffa8f8a4966] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[12:41:04.637 PM]: Connection[id: 7017fbb1-efd6-4519-a8c7-3ffa8f8a4966] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[12:41:04.638 PM]: Connection[id: 7017fbb1-efd6-4519-a8c7-3ffa8f8a4966] - connection object created successfully."}
+{"level":"INFO","message":"[12:41:04.638 PM]: Connection[id: 7017fbb1-efd6-4519-a8c7-3ffa8f8a4966] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[12:41:04.640 PM]: Connection[id: 7017fbb1-efd6-4519-a8c7-3ffa8f8a4966] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[12:41:04.640 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[12:41:04.642 PM]: No client config detected."}
+{"level":"INFO","message":"[12:41:04.643 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[12:41:04.643 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[12:41:04.646 PM]: Connection[id: 7017fbb1-efd6-4519-a8c7-3ffa8f8a4966] - connected successfully after 7.24 milliseconds"}
+{"level":"INFO","message":"[12:41:59.466 PM]: Creating new connection object"}
+{"level":"INFO","message":"[12:41:59.477 PM]: Creating Connection[id: 10bae3c2-3bd8-4dd7-b82c-660dbb3cba77] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[12:41:59.477 PM]: Connection[id: 10bae3c2-3bd8-4dd7-b82c-660dbb3cba77] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[12:41:59.478 PM]: Connection[id: 10bae3c2-3bd8-4dd7-b82c-660dbb3cba77] - connection object created successfully."}
+{"level":"INFO","message":"[12:41:59.478 PM]: Connection[id: 10bae3c2-3bd8-4dd7-b82c-660dbb3cba77] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[12:41:59.479 PM]: Connection[id: 10bae3c2-3bd8-4dd7-b82c-660dbb3cba77] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[12:41:59.479 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[12:41:59.481 PM]: No client config detected."}
+{"level":"INFO","message":"[12:41:59.481 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[12:41:59.481 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[12:41:59.484 PM]: Connection[id: 10bae3c2-3bd8-4dd7-b82c-660dbb3cba77] - connected successfully after 5.65 milliseconds"}
+{"level":"INFO","message":"[1:02:16.997 PM]: Creating new connection object"}
+{"level":"INFO","message":"[1:02:17.009 PM]: Creating Connection[id: c2197d56-09ed-4db6-9ed0-83769e481301] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[1:02:17.009 PM]: Connection[id: c2197d56-09ed-4db6-9ed0-83769e481301] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[1:02:17.009 PM]: Connection[id: c2197d56-09ed-4db6-9ed0-83769e481301] - connection object created successfully."}
+{"level":"INFO","message":"[1:12:43.709 PM]: Creating new connection object"}
+{"level":"INFO","message":"[1:12:43.720 PM]: Creating Connection[id: 80df8859-7ade-4f16-9290-8ff7e746d704] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[1:12:43.722 PM]: Connection[id: 80df8859-7ade-4f16-9290-8ff7e746d704] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[1:12:43.723 PM]: Connection[id: 80df8859-7ade-4f16-9290-8ff7e746d704] - connection object created successfully."}
+{"level":"INFO","message":"[1:12:43.724 PM]: Connection[id: 80df8859-7ade-4f16-9290-8ff7e746d704] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[1:12:43.725 PM]: Connection[id: 80df8859-7ade-4f16-9290-8ff7e746d704] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[1:12:43.725 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[1:12:43.731 PM]: No client config detected."}
+{"level":"INFO","message":"[1:12:43.732 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[1:12:43.732 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[1:12:43.735 PM]: Connection[id: 80df8859-7ade-4f16-9290-8ff7e746d704] - connected successfully after 11.24 milliseconds"}
+{"level":"INFO","message":"[1:13:02.235 PM]: Creating new connection object"}
+{"level":"INFO","message":"[1:13:02.246 PM]: Creating Connection[id: ec56beb2-4a5f-4514-ad4a-2c0e2cccf74e] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[1:13:02.247 PM]: Connection[id: ec56beb2-4a5f-4514-ad4a-2c0e2cccf74e] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[1:13:02.247 PM]: Connection[id: ec56beb2-4a5f-4514-ad4a-2c0e2cccf74e] - connection object created successfully."}
+{"level":"INFO","message":"[1:13:02.247 PM]: Connection[id: ec56beb2-4a5f-4514-ad4a-2c0e2cccf74e] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[1:13:02.248 PM]: Connection[id: ec56beb2-4a5f-4514-ad4a-2c0e2cccf74e] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[1:13:02.249 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[1:13:02.251 PM]: No client config detected."}
+{"level":"INFO","message":"[1:13:02.251 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[1:13:02.251 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[1:13:02.254 PM]: Connection[id: ec56beb2-4a5f-4514-ad4a-2c0e2cccf74e] - connected successfully after 6.31 milliseconds"}
+{"level":"INFO","message":"[1:14:11.682 PM]: Creating new connection object"}
+{"level":"INFO","message":"[1:14:11.693 PM]: Creating Connection[id: 786d7ef5-0d11-4207-b884-fb4dd683aebf] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[1:14:11.693 PM]: Connection[id: 786d7ef5-0d11-4207-b884-fb4dd683aebf] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[1:14:11.694 PM]: Connection[id: 786d7ef5-0d11-4207-b884-fb4dd683aebf] - connection object created successfully."}
+{"level":"INFO","message":"[1:14:11.694 PM]: Connection[id: 786d7ef5-0d11-4207-b884-fb4dd683aebf] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[1:14:11.695 PM]: Connection[id: 786d7ef5-0d11-4207-b884-fb4dd683aebf] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[1:14:11.695 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[1:14:11.698 PM]: No client config detected."}
+{"level":"INFO","message":"[1:14:11.699 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[1:14:11.699 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[1:14:11.701 PM]: Connection[id: 786d7ef5-0d11-4207-b884-fb4dd683aebf] - connected successfully after 7.27 milliseconds"}
+{"level":"INFO","message":"[1:15:23.438 PM]: Creating new connection object"}
+{"level":"INFO","message":"[1:15:23.453 PM]: Creating Connection[id: 9403096c-2eb2-4308-b57f-3d46b65b161f] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[1:15:23.453 PM]: Connection[id: 9403096c-2eb2-4308-b57f-3d46b65b161f] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[1:15:23.454 PM]: Connection[id: 9403096c-2eb2-4308-b57f-3d46b65b161f] - connection object created successfully."}
+{"level":"INFO","message":"[1:15:23.464 PM]: Connection[id: 9403096c-2eb2-4308-b57f-3d46b65b161f] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[1:15:23.470 PM]: Connection[id: 9403096c-2eb2-4308-b57f-3d46b65b161f] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[1:15:23.470 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[1:15:23.473 PM]: No client config detected."}
+{"level":"INFO","message":"[1:15:23.473 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[1:15:23.473 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[1:15:23.476 PM]: Connection[id: 9403096c-2eb2-4308-b57f-3d46b65b161f] - connected successfully after 12.13 milliseconds"}
+{"level":"INFO","message":"[1:18:43.955 PM]: Creating new connection object"}
+{"level":"INFO","message":"[1:18:43.966 PM]: Creating Connection[id: 6449b1db-f32e-410b-86c3-8e65796fff9a] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[1:18:43.967 PM]: Connection[id: 6449b1db-f32e-410b-86c3-8e65796fff9a] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[1:18:43.967 PM]: Connection[id: 6449b1db-f32e-410b-86c3-8e65796fff9a] - connection object created successfully."}
+{"level":"INFO","message":"[1:18:43.968 PM]: Connection[id: 6449b1db-f32e-410b-86c3-8e65796fff9a] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[1:18:43.969 PM]: Connection[id: 6449b1db-f32e-410b-86c3-8e65796fff9a] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[1:18:43.969 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[1:18:43.971 PM]: No client config detected."}
+{"level":"INFO","message":"[1:18:43.971 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[1:18:43.972 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[1:18:43.974 PM]: Connection[id: 6449b1db-f32e-410b-86c3-8e65796fff9a] - connected successfully after 6.09 milliseconds"}
+{"level":"INFO","message":"[1:18:44.867 PM]: Connection[id: 6449b1db-f32e-410b-86c3-8e65796fff9a] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[1:18:57.340 PM]: Creating new connection object"}
+{"level":"INFO","message":"[1:18:57.351 PM]: Creating Connection[id: 9ae1c187-5dbc-4dc8-bf07-9ce6a1ca16d3] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[1:18:57.351 PM]: Connection[id: 9ae1c187-5dbc-4dc8-bf07-9ce6a1ca16d3] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[1:18:57.352 PM]: Connection[id: 9ae1c187-5dbc-4dc8-bf07-9ce6a1ca16d3] - connection object created successfully."}
+{"level":"INFO","message":"[1:18:57.352 PM]: Connection[id: 9ae1c187-5dbc-4dc8-bf07-9ce6a1ca16d3] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[1:18:57.353 PM]: Connection[id: 9ae1c187-5dbc-4dc8-bf07-9ce6a1ca16d3] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[1:18:57.353 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[1:18:57.355 PM]: No client config detected."}
+{"level":"INFO","message":"[1:18:57.355 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[1:18:57.355 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[1:18:57.357 PM]: Connection[id: 9ae1c187-5dbc-4dc8-bf07-9ce6a1ca16d3] - connected successfully after 5.35 milliseconds"}
+{"level":"INFO","message":"[1:18:58.093 PM]: Connection[id: 9ae1c187-5dbc-4dc8-bf07-9ce6a1ca16d3] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[1:23:21.732 PM]: Creating new connection object"}
+{"level":"INFO","message":"[1:23:21.742 PM]: Creating Connection[id: ecb2b4ef-0654-4c5e-8f9f-523fad9d8316] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[1:23:21.743 PM]: Connection[id: ecb2b4ef-0654-4c5e-8f9f-523fad9d8316] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[1:23:21.743 PM]: Connection[id: ecb2b4ef-0654-4c5e-8f9f-523fad9d8316] - connection object created successfully."}
+{"level":"INFO","message":"[1:23:21.744 PM]: Connection[id: ecb2b4ef-0654-4c5e-8f9f-523fad9d8316] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[1:23:21.745 PM]: Connection[id: ecb2b4ef-0654-4c5e-8f9f-523fad9d8316] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[1:23:21.745 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[1:23:21.746 PM]: No client config detected."}
+{"level":"INFO","message":"[1:23:21.747 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[1:23:21.747 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[1:23:21.749 PM]: Connection[id: ecb2b4ef-0654-4c5e-8f9f-523fad9d8316] - connected successfully after 5.38 milliseconds"}
+{"level":"INFO","message":"[1:36:04.482 PM]: Creating new connection object"}
+{"level":"INFO","message":"[1:36:04.492 PM]: Creating Connection[id: 2722a129-51c4-40cc-b9ee-b4e9635c5317] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[1:36:04.493 PM]: Connection[id: 2722a129-51c4-40cc-b9ee-b4e9635c5317] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[1:36:04.493 PM]: Connection[id: 2722a129-51c4-40cc-b9ee-b4e9635c5317] - connection object created successfully."}
+{"level":"INFO","message":"[1:36:04.494 PM]: Connection[id: 2722a129-51c4-40cc-b9ee-b4e9635c5317] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[1:36:04.495 PM]: Connection[id: 2722a129-51c4-40cc-b9ee-b4e9635c5317] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[1:36:04.495 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[1:36:04.497 PM]: No client config detected."}
+{"level":"INFO","message":"[1:36:04.498 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[1:36:04.498 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[1:36:04.501 PM]: Connection[id: 2722a129-51c4-40cc-b9ee-b4e9635c5317] - connected successfully after 7.1 milliseconds"}
+{"level":"INFO","message":"[1:38:16.687 PM]: Creating new connection object"}
+{"level":"INFO","message":"[1:38:16.696 PM]: Creating Connection[id: 9f7fc340-df7e-4cdd-a584-5d1d6d5900cc] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[1:38:16.696 PM]: Connection[id: 9f7fc340-df7e-4cdd-a584-5d1d6d5900cc] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[1:38:16.696 PM]: Connection[id: 9f7fc340-df7e-4cdd-a584-5d1d6d5900cc] - connection object created successfully."}
+{"level":"INFO","message":"[1:38:47.911 PM]: Creating new connection object"}
+{"level":"INFO","message":"[1:38:47.921 PM]: Creating Connection[id: c0bc69d4-a849-4663-8806-1be15920a887] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[1:38:47.922 PM]: Connection[id: c0bc69d4-a849-4663-8806-1be15920a887] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[1:38:47.922 PM]: Connection[id: c0bc69d4-a849-4663-8806-1be15920a887] - connection object created successfully."}
+{"level":"INFO","message":"[1:43:11.555 PM]: Creating new connection object"}
+{"level":"INFO","message":"[1:43:11.565 PM]: Creating Connection[id: 3a2fc236-4ce6-40ab-a60c-ff9376e69252] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[1:43:11.566 PM]: Connection[id: 3a2fc236-4ce6-40ab-a60c-ff9376e69252] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[1:43:11.566 PM]: Connection[id: 3a2fc236-4ce6-40ab-a60c-ff9376e69252] - connection object created successfully."}
+{"level":"INFO","message":"[1:43:40.469 PM]: Creating new connection object"}
+{"level":"INFO","message":"[1:43:40.479 PM]: Creating Connection[id: e686a206-b3c7-496a-afe2-56eb470fe1eb] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[1:43:40.479 PM]: Connection[id: e686a206-b3c7-496a-afe2-56eb470fe1eb] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[1:43:40.480 PM]: Connection[id: e686a206-b3c7-496a-afe2-56eb470fe1eb] - connection object created successfully."}
+{"level":"INFO","message":"[1:45:28.096 PM]: Creating new connection object"}
+{"level":"INFO","message":"[1:45:28.105 PM]: Creating Connection[id: 55b7926a-257c-4a96-8d8a-83c6167af4da] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[1:45:28.106 PM]: Connection[id: 55b7926a-257c-4a96-8d8a-83c6167af4da] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[1:45:28.106 PM]: Connection[id: 55b7926a-257c-4a96-8d8a-83c6167af4da] - connection object created successfully."}
+{"level":"INFO","message":"[1:47:02.413 PM]: Creating new connection object"}
+{"level":"INFO","message":"[1:47:02.423 PM]: Creating Connection[id: d7d48b79-bb9e-4523-8d19-97af5ac6c962] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[1:47:02.424 PM]: Connection[id: d7d48b79-bb9e-4523-8d19-97af5ac6c962] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[1:47:02.424 PM]: Connection[id: d7d48b79-bb9e-4523-8d19-97af5ac6c962] - connection object created successfully."}
+{"level":"INFO","message":"[1:47:26.843 PM]: Creating new connection object"}
+{"level":"INFO","message":"[1:47:26.853 PM]: Creating Connection[id: cedf63f9-d077-4b4c-a901-2b8c5d366c4f] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[1:47:26.853 PM]: Connection[id: cedf63f9-d077-4b4c-a901-2b8c5d366c4f] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[1:47:26.854 PM]: Connection[id: cedf63f9-d077-4b4c-a901-2b8c5d366c4f] - connection object created successfully."}
+{"level":"INFO","message":"[1:55:21.236 PM]: Creating new connection object"}
+{"level":"INFO","message":"[1:55:21.246 PM]: Creating Connection[id: fcd9d008-9c1a-4ceb-b6a8-7c41e4c7d251] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[1:55:21.246 PM]: Connection[id: fcd9d008-9c1a-4ceb-b6a8-7c41e4c7d251] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[1:55:21.247 PM]: Connection[id: fcd9d008-9c1a-4ceb-b6a8-7c41e4c7d251] - connection object created successfully."}
+{"level":"INFO","message":"[1:55:21.247 PM]: Connection[id: fcd9d008-9c1a-4ceb-b6a8-7c41e4c7d251] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[1:55:21.248 PM]: Connection[id: fcd9d008-9c1a-4ceb-b6a8-7c41e4c7d251] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[1:55:21.248 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[1:55:21.250 PM]: No client config detected."}
+{"level":"INFO","message":"[1:55:21.250 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[1:55:21.251 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[1:55:21.253 PM]: Connection[id: fcd9d008-9c1a-4ceb-b6a8-7c41e4c7d251] - connected successfully after 5.57 milliseconds"}
+{"level":"INFO","message":"[2:35:51.676 PM]: Creating new connection object"}
+{"level":"INFO","message":"[2:35:51.687 PM]: Creating Connection[id: a41cb4fd-0378-45b2-99f2-8da15f8d3f6b] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[2:35:51.688 PM]: Connection[id: a41cb4fd-0378-45b2-99f2-8da15f8d3f6b] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[2:35:51.688 PM]: Connection[id: a41cb4fd-0378-45b2-99f2-8da15f8d3f6b] - connection object created successfully."}
+{"level":"INFO","message":"[2:35:51.689 PM]: Connection[id: a41cb4fd-0378-45b2-99f2-8da15f8d3f6b] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[2:35:51.690 PM]: Connection[id: a41cb4fd-0378-45b2-99f2-8da15f8d3f6b] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[2:35:51.690 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[2:35:51.691 PM]: No client config detected."}
+{"level":"INFO","message":"[2:35:51.692 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[2:35:51.692 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[2:35:51.694 PM]: Connection[id: a41cb4fd-0378-45b2-99f2-8da15f8d3f6b] - connected successfully after 5.61 milliseconds"}
+{"level":"INFO","message":"[2:36:04.194 PM]: Creating new connection object"}
+{"level":"INFO","message":"[2:36:04.205 PM]: Creating Connection[id: b4f9c15f-f8bc-4d00-aaef-a630f034ac65] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[2:36:04.205 PM]: Connection[id: b4f9c15f-f8bc-4d00-aaef-a630f034ac65] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[2:36:04.206 PM]: Connection[id: b4f9c15f-f8bc-4d00-aaef-a630f034ac65] - connection object created successfully."}
+{"level":"INFO","message":"[2:36:04.206 PM]: Connection[id: b4f9c15f-f8bc-4d00-aaef-a630f034ac65] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[2:36:04.207 PM]: Connection[id: b4f9c15f-f8bc-4d00-aaef-a630f034ac65] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[2:36:04.208 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[2:36:04.210 PM]: No client config detected."}
+{"level":"INFO","message":"[2:36:04.210 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[2:36:04.210 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[2:36:04.212 PM]: Connection[id: b4f9c15f-f8bc-4d00-aaef-a630f034ac65] - connected successfully after 5.92 milliseconds"}
+{"level":"INFO","message":"[2:36:53.416 PM]: Creating new connection object"}
+{"level":"INFO","message":"[2:36:53.427 PM]: Creating Connection[id: 8969a1f9-aa0b-4376-991e-2b54f53e686c] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[2:36:53.428 PM]: Connection[id: 8969a1f9-aa0b-4376-991e-2b54f53e686c] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[2:36:53.428 PM]: Connection[id: 8969a1f9-aa0b-4376-991e-2b54f53e686c] - connection object created successfully."}
+{"level":"INFO","message":"[2:36:53.428 PM]: Connection[id: 8969a1f9-aa0b-4376-991e-2b54f53e686c] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[2:36:53.429 PM]: Connection[id: 8969a1f9-aa0b-4376-991e-2b54f53e686c] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[2:36:53.430 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[2:36:53.431 PM]: No client config detected."}
+{"level":"INFO","message":"[2:36:53.432 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[2:36:53.432 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[2:36:53.434 PM]: Connection[id: 8969a1f9-aa0b-4376-991e-2b54f53e686c] - connected successfully after 5.86 milliseconds"}
+{"level":"INFO","message":"[2:50:35.214 PM]: Creating new connection object"}
+{"level":"INFO","message":"[2:50:35.225 PM]: Creating Connection[id: bfa72406-e18d-4dad-b353-663b1d39c7aa] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[2:50:35.225 PM]: Connection[id: bfa72406-e18d-4dad-b353-663b1d39c7aa] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[2:50:35.225 PM]: Connection[id: bfa72406-e18d-4dad-b353-663b1d39c7aa] - connection object created successfully."}
+{"level":"INFO","message":"[2:50:35.226 PM]: Connection[id: bfa72406-e18d-4dad-b353-663b1d39c7aa] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[2:50:35.226 PM]: Connection[id: bfa72406-e18d-4dad-b353-663b1d39c7aa] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[2:50:35.227 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[2:50:35.229 PM]: No client config detected."}
+{"level":"INFO","message":"[2:50:35.229 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[2:50:35.230 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[2:50:35.232 PM]: Connection[id: bfa72406-e18d-4dad-b353-663b1d39c7aa] - connected successfully after 6.55 milliseconds"}
+{"level":"INFO","message":"[2:52:16.653 PM]: Creating new connection object"}
+{"level":"INFO","message":"[2:52:16.663 PM]: Creating Connection[id: a84926b0-2830-423d-b115-c7268880ffd6] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: undefined, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22631"}
+{"level":"INFO","message":"[2:52:16.664 PM]: Connection[id: a84926b0-2830-423d-b115-c7268880ffd6] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[2:52:16.664 PM]: Connection[id: a84926b0-2830-423d-b115-c7268880ffd6] - connection object created successfully."}
+{"level":"INFO","message":"[2:52:16.664 PM]: Connection[id: a84926b0-2830-423d-b115-c7268880ffd6] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[2:52:16.665 PM]: Connection[id: a84926b0-2830-423d-b115-c7268880ffd6] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[2:52:16.666 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[2:52:16.667 PM]: No client config detected."}
+{"level":"INFO","message":"[2:52:16.667 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[2:52:16.668 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[2:52:16.670 PM]: Connection[id: a84926b0-2830-423d-b115-c7268880ffd6] - connected successfully after 5.8 milliseconds"}
+{"level":"INFO","message":"[3:03:24.531 PM]: Creating new connection object"}
+{"level":"INFO","message":"[3:03:24.548 PM]: Creating Connection[id: e2926725-4fff-4795-b65a-25c9fec4f3f9] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: undefined, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22631"}
+{"level":"INFO","message":"[3:03:24.562 PM]: Connection[id: e2926725-4fff-4795-b65a-25c9fec4f3f9] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[3:03:24.563 PM]: Connection[id: e2926725-4fff-4795-b65a-25c9fec4f3f9] - connection object created successfully."}
+{"level":"INFO","message":"[3:03:24.573 PM]: Connection[id: e2926725-4fff-4795-b65a-25c9fec4f3f9] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[3:03:24.574 PM]: Connection[id: e2926725-4fff-4795-b65a-25c9fec4f3f9] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[3:03:24.575 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[3:03:24.582 PM]: No client config detected."}
+{"level":"INFO","message":"[3:03:24.582 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[3:03:24.585 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[3:03:24.587 PM]: Connection[id: e2926725-4fff-4795-b65a-25c9fec4f3f9] - connected successfully after 14.58 milliseconds"}
+{"level":"INFO","message":"[3:10:07.257 PM]: Creating new connection object"}
+{"level":"INFO","message":"[3:10:07.269 PM]: Creating Connection[id: f4eac23c-b5b8-4d84-9d64-5e605a9b4c44] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: undefined, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22631"}
+{"level":"INFO","message":"[3:10:07.269 PM]: Connection[id: f4eac23c-b5b8-4d84-9d64-5e605a9b4c44] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[3:10:07.272 PM]: Connection[id: f4eac23c-b5b8-4d84-9d64-5e605a9b4c44] - connection object created successfully."}
+{"level":"INFO","message":"[3:10:07.280 PM]: Connection[id: f4eac23c-b5b8-4d84-9d64-5e605a9b4c44] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[3:10:07.282 PM]: Connection[id: f4eac23c-b5b8-4d84-9d64-5e605a9b4c44] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[3:10:07.296 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[3:10:07.300 PM]: No client config detected."}
+{"level":"INFO","message":"[3:10:07.303 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[3:10:07.313 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[3:10:07.318 PM]: Connection[id: f4eac23c-b5b8-4d84-9d64-5e605a9b4c44] - connected successfully after 38.38 milliseconds"}
+{"level":"INFO","message":"[3:14:04.059 PM]: Creating new connection object"}
+{"level":"INFO","message":"[3:14:04.070 PM]: Creating Connection[id: dc1545bc-8f65-4357-b1f7-a9dbe2c19002] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: undefined, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22631"}
+{"level":"INFO","message":"[3:14:04.071 PM]: Connection[id: dc1545bc-8f65-4357-b1f7-a9dbe2c19002] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[3:14:04.072 PM]: Connection[id: dc1545bc-8f65-4357-b1f7-a9dbe2c19002] - connection object created successfully."}
+{"level":"INFO","message":"[3:14:04.072 PM]: Connection[id: dc1545bc-8f65-4357-b1f7-a9dbe2c19002] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[3:14:04.073 PM]: Connection[id: dc1545bc-8f65-4357-b1f7-a9dbe2c19002] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[3:14:04.073 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[3:14:04.075 PM]: No client config detected."}
+{"level":"INFO","message":"[3:14:04.076 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[3:14:04.076 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[3:14:04.078 PM]: Connection[id: dc1545bc-8f65-4357-b1f7-a9dbe2c19002] - connected successfully after 6.12 milliseconds"}
+{"level":"INFO","message":"[3:16:06.396 PM]: Creating new connection object"}
+{"level":"INFO","message":"[3:16:06.407 PM]: Creating Connection[id: 3a68e71b-8384-45c1-9308-c25a676e635e] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: undefined, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22631"}
+{"level":"INFO","message":"[3:16:06.407 PM]: Connection[id: 3a68e71b-8384-45c1-9308-c25a676e635e] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[3:16:06.408 PM]: Connection[id: 3a68e71b-8384-45c1-9308-c25a676e635e] - connection object created successfully."}
+{"level":"INFO","message":"[3:16:06.409 PM]: Connection[id: 3a68e71b-8384-45c1-9308-c25a676e635e] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[3:16:06.410 PM]: Connection[id: 3a68e71b-8384-45c1-9308-c25a676e635e] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[3:16:06.410 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[3:16:06.413 PM]: No client config detected."}
+{"level":"INFO","message":"[3:16:06.414 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[3:16:06.414 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[3:16:06.416 PM]: Connection[id: 3a68e71b-8384-45c1-9308-c25a676e635e] - connected successfully after 7.72 milliseconds"}
+{"level":"INFO","message":"[3:18:03.522 PM]: Creating new connection object"}
+{"level":"INFO","message":"[3:18:03.533 PM]: Creating Connection[id: 8b47ad3b-6b01-4f6e-bfcb-ce019ebe6243] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: undefined, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22631"}
+{"level":"INFO","message":"[3:18:03.533 PM]: Connection[id: 8b47ad3b-6b01-4f6e-bfcb-ce019ebe6243] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[3:18:03.534 PM]: Connection[id: 8b47ad3b-6b01-4f6e-bfcb-ce019ebe6243] - connection object created successfully."}
+{"level":"INFO","message":"[3:18:03.534 PM]: Connection[id: 8b47ad3b-6b01-4f6e-bfcb-ce019ebe6243] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[3:18:03.535 PM]: Connection[id: 8b47ad3b-6b01-4f6e-bfcb-ce019ebe6243] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[3:18:03.535 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[3:18:03.538 PM]: No client config detected."}
+{"level":"INFO","message":"[3:18:03.538 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[3:18:03.539 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[3:18:03.541 PM]: Connection[id: 8b47ad3b-6b01-4f6e-bfcb-ce019ebe6243] - connected successfully after 7.07 milliseconds"}
+{"level":"INFO","message":"[3:19:12.357 PM]: Creating new connection object"}
+{"level":"INFO","message":"[3:19:12.368 PM]: Creating Connection[id: 5f4476b0-768e-4ecb-ab5e-1dad18e851f0] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[3:19:12.368 PM]: Connection[id: 5f4476b0-768e-4ecb-ab5e-1dad18e851f0] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[3:19:12.369 PM]: Connection[id: 5f4476b0-768e-4ecb-ab5e-1dad18e851f0] - connection object created successfully."}
+{"level":"INFO","message":"[3:19:12.369 PM]: Connection[id: 5f4476b0-768e-4ecb-ab5e-1dad18e851f0] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[3:19:12.370 PM]: Connection[id: 5f4476b0-768e-4ecb-ab5e-1dad18e851f0] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[3:19:12.371 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[3:19:12.372 PM]: No client config detected."}
+{"level":"INFO","message":"[3:19:12.373 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[3:19:12.373 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[3:19:12.375 PM]: Connection[id: 5f4476b0-768e-4ecb-ab5e-1dad18e851f0] - connected successfully after 5.73 milliseconds"}
+{"level":"INFO","message":"[3:21:41.367 PM]: Creating new connection object"}
+{"level":"INFO","message":"[3:21:41.384 PM]: Creating Connection[id: 58b14839-a195-4c88-b6cf-79ee612fbb23] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[3:21:41.389 PM]: Connection[id: 58b14839-a195-4c88-b6cf-79ee612fbb23] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[3:21:41.389 PM]: Connection[id: 58b14839-a195-4c88-b6cf-79ee612fbb23] - connection object created successfully."}
+{"level":"INFO","message":"[3:21:41.390 PM]: Connection[id: 58b14839-a195-4c88-b6cf-79ee612fbb23] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[3:21:41.398 PM]: Connection[id: 58b14839-a195-4c88-b6cf-79ee612fbb23] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[3:21:41.406 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[3:21:41.410 PM]: No client config detected."}
+{"level":"INFO","message":"[3:21:41.413 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[3:21:41.422 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[3:21:41.425 PM]: Connection[id: 58b14839-a195-4c88-b6cf-79ee612fbb23] - connected successfully after 35.32 milliseconds"}
+{"level":"INFO","message":"[3:22:44.066 PM]: Creating new connection object"}
+{"level":"INFO","message":"[3:22:44.078 PM]: Creating Connection[id: 1b0ff60f-b2be-4bc0-82e6-15057eb8d3a2] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[3:22:44.078 PM]: Connection[id: 1b0ff60f-b2be-4bc0-82e6-15057eb8d3a2] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[3:22:44.078 PM]: Connection[id: 1b0ff60f-b2be-4bc0-82e6-15057eb8d3a2] - connection object created successfully."}
+{"level":"INFO","message":"[3:22:44.079 PM]: Connection[id: 1b0ff60f-b2be-4bc0-82e6-15057eb8d3a2] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[3:22:44.080 PM]: Connection[id: 1b0ff60f-b2be-4bc0-82e6-15057eb8d3a2] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[3:22:44.080 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[3:22:44.084 PM]: No client config detected."}
+{"level":"INFO","message":"[3:22:44.084 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[3:22:44.084 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[3:22:44.086 PM]: Connection[id: 1b0ff60f-b2be-4bc0-82e6-15057eb8d3a2] - connected successfully after 7.02 milliseconds"}
+{"level":"INFO","message":"[3:24:54.472 PM]: Creating new connection object"}
+{"level":"INFO","message":"[3:24:54.484 PM]: Creating Connection[id: 1e763226-d43e-4f05-8ffc-e6d1d2d3634e] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[3:24:54.485 PM]: Connection[id: 1e763226-d43e-4f05-8ffc-e6d1d2d3634e] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[3:24:54.485 PM]: Connection[id: 1e763226-d43e-4f05-8ffc-e6d1d2d3634e] - connection object created successfully."}
+{"level":"INFO","message":"[3:24:54.486 PM]: Connection[id: 1e763226-d43e-4f05-8ffc-e6d1d2d3634e] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[3:24:54.487 PM]: Connection[id: 1e763226-d43e-4f05-8ffc-e6d1d2d3634e] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[3:24:54.487 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[3:24:54.488 PM]: No client config detected."}
+{"level":"INFO","message":"[3:24:54.489 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[3:24:54.489 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[3:24:54.491 PM]: Connection[id: 1e763226-d43e-4f05-8ffc-e6d1d2d3634e] - connected successfully after 5.59 milliseconds"}
+{"level":"INFO","message":"[3:31:23.356 PM]: Creating new connection object"}
+{"level":"INFO","message":"[3:31:23.367 PM]: Creating Connection[id: ff11aab3-3a92-45b5-9df0-d64dd058c827] with host: powerschool-sunnysideusdusaz.snowflakecomputing.com, account: powerschool-sunnysideusdusaz, accessUrl: https://powerschool-sunnysideusdusaz.snowflakecomputing.com, user: WebUser, role: undefined, database: PD_SUNNYSIDEUSDUSAZ, schema: PSSIS, warehouse: PD_CUSTOMER_WEB20768_DSR_WH, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.22"}
+{"level":"INFO","message":"[3:31:23.367 PM]: Connection[id: ff11aab3-3a92-45b5-9df0-d64dd058c827] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 2.3.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[3:31:23.368 PM]: Connection[id: ff11aab3-3a92-45b5-9df0-d64dd058c827] - connection object created successfully."}
+{"level":"INFO","message":"[3:31:23.368 PM]: Connection[id: ff11aab3-3a92-45b5-9df0-d64dd058c827] - connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[3:31:23.369 PM]: Connection[id: ff11aab3-3a92-45b5-9df0-d64dd058c827] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[3:31:23.369 PM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[3:31:23.371 PM]: No client config detected."}
+{"level":"INFO","message":"[3:31:23.371 PM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[3:31:23.372 PM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[3:31:23.374 PM]: Connection[id: ff11aab3-3a92-45b5-9df0-d64dd058c827] - connected successfully after 5.94 milliseconds"}
